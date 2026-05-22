@@ -1,0 +1,21 @@
+{
+  "name": "semiconductor-web-backend",
+  "version": "1.0.0",
+  "description": "반도체 논문 조회 웹 시스템 - Node.js 백엔드",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "msnodesqlv8": "^5.1.9",
+    "mssql": "^11.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
